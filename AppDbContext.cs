@@ -1,9 +1,11 @@
 ﻿using Microsoft.EntityFrameworkCore;
 
-public class AppDbContext : DbContext
+namespace Assignment11._1
 {
-    public DbSet<Book> Books { get; set; }
-
-    protected override void OnConfiguring(DbContextOptionsBuilder options)
-        => options.UseSqlite("Data Source=books.db");
+    public class AppDbContext : DbContext
+    {
+        public DbSet<Book> Books { get; set; }
+        protected override void OnConfiguring(DbContextOptionsBuilder options)
+            => options.UseSqlite("Data Source=books.db");
+    }
 }
